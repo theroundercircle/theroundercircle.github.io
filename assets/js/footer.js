@@ -36,7 +36,8 @@ class MainFooter extends HTMLElement {
 		      alt="Illustration of California poppies"
 		      class="footer-graphic"
 		    />
-		    <p>&copy; 2026 The Rounder Circle</p>
+		    <p><a href="https://bandtakes.onrender.com/" aria-label="Band login" rel="nofollow noreferrer"
+		      style="all:unset;cursor:default">&copy;</a> 2026 The Rounder Circle</p>
 		</footer>`;	
 	}
 }
